@@ -1,1 +1,7 @@
-export default NavBar;
+export default function Navbar() {
+  return (
+    <nav>
+      
+    </nav>
+  );
+}
